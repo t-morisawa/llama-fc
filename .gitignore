@@ -1,0 +1,36 @@
+# Python venv
+Llama_FT_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# データセット（再取得可能）
+data/
+
+# 学習結果（巨大 + 機械依存）
+output/
+
+# HF キャッシュへのシンボリックリンクを間違えて貼った場合の保険
+*.safetensors
+*.bin
+*.pth
+
+# ログ
+*.log
+
+# macOS
+.DS_Store
+
+# エディタ
+.vscode/
+.idea/
+
+# Claude Code のセッション用データ
+.claude/
+
+# env
+.env
+.env.*

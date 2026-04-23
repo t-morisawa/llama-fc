@@ -1,0 +1,12 @@
+# Apple Silicon (arm64 macOS) 向けに調整した Llama LoRA fine-tuning 環境
+# ベース: https://note.com/izai/n/n215ef44f6594
+# 変更点: torchのCUDA指定を外し、bitsandbytesを除外、peftを新しめに
+
+torch==2.5.1
+transformers==4.47.1
+datasets==3.2.0
+peft==0.14.0
+accelerate==1.2.1
+wandb==0.19.8
+sentencepiece
+protobuf
